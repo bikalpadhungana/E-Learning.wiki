@@ -220,7 +220,7 @@ radiation tolerance, thermal cycling, vibration, and shock.
 The On-Board Computer (OBC) is a critical component of a CubeSat mission, and its design must take into account a variety of factors to ensure its successful operation. These factors include processing capability, memory, interoperability and interfacing capabilities, reliability of software, power requirements, size and weight, radiation tolerance, single point of failure, thermal management, power management, fault tolerance, security, testability, scalability, and adherence to industry standards. It's essential to consider the state of the art of OBCs, the types of hardware and software used, and the major role and requirements that must be considered when designing an OBC for a 1U CubeSat. A well-designed OBC can help ensure the success of a CubeSat mission by ensuring that the satellite's subsystems can work together effectively and efficiently.
 
 ***
-# CubeSat Sub-system: Sensor Sub-system
+# CubeSat Sub-system: Sensor
  
 This chapter will provide a
 comprehensive overview of sensor sub-systems on Cubesats. We will begin by
