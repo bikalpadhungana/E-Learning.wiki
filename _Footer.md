@@ -12,4 +12,4 @@
 ## Satellite Mission
 ### Idea Brainstorming
 ### mission Implementation
-### Data Visualisation Ans Analysis
+### Data Visualisation and Analysis
