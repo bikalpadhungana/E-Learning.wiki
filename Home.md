@@ -3,8 +3,8 @@
 The history of satellites dates back to the late 1940s and early 1950s, when the Soviet Union and the United States began launching them into orbit for military and scientific purposes. The first successful satellite launch was the Soviet Union's Sputnik 1 in 1957. Since then, satellites have been used for a wide range of applications, including telecommunications, weather forecasting, navigation, and Earth observation.
  
 ***
-
 A CubeSat is a type of miniaturized satellite for space research that usually has a volume of exactly one liter (10 cm cube), has a mass of no more than 1.33 kilograms, and typically uses commercial off-the-shelf electronic components. The CubeSat concept was first proposed by professors Bob Twiggs and Jordi Puig-Suari of California Polytechnic State University and Stanford University, respectively, in 1999 as an educational tool for university students. The goal was to make space technology more accessible and affordable to universities, research institutions, and small businesses. The first CubeSat, called CubeSat-1, was launched in June 2003 as a secondary payload on a Russian rocket. Since then, hundreds of CubeSats have been launched by various countries and organizations.
+![First CubeSat](https://upload.wikimedia.org/wikipedia/commons/f/f2/Ncube2.jpg)
  
 ***
 
@@ -48,7 +48,7 @@ CubeSats are a cost-effective and flexible option for performing a wide range of
 # Bus System in CubeSats
  
 The bus system in a CubeSat refers to the various subsystems and components that make up the satellite, such as the power system, communication system, and control system. These subsystems work together to allow the CubeSat to perform its intended mission. In this chapter, we will discuss the importance of the bus system in a CubeSat, the different subsystems that make up the bus system, and the requirements that need to be followed while designing the bus system.
-
+![Bus System](https://d3i71xaburhd42.cloudfront.net/c08a835a43c2aea440c60f55c10d881ee6e39641/3-Figure3-1.png)
 ## Bus System vs Subsystem
 Before delving into the details of the
 bus system, it is important to understand the difference between the bus system
