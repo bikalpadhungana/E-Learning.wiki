@@ -22,6 +22,7 @@ In recent years, CubeSats have also been used in interplanetary missions, such a
 Orbits for CubeSat:
  
 There are many different types of CubeSat orbits that can be used for different missions. The altitude, orbital shape, and angle with the equatorial plane are all important parameters that can affect a CubeSat's capabilities and performance.
+![Cubesat on LEO orbit](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F1437b219-9a35-40e0-866b-b25e2c7da20c_715x415.gif)
 ***
 
 Altitude is a key factor in determining a CubeSat's field of view and ground resolution. A CubeSat in a higher orbit will have a wider field of view but lower resolution, while a CubeSat in a lower orbit will have a higher resolution but a more limited field of view.
