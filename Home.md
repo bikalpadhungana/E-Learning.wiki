@@ -4,8 +4,8 @@ The history of satellites dates back to the late 1940s and early 1950s, when the
 <br>
 A CubeSat is a type of miniaturized satellite for space research that usually has a volume of exactly one liter (10 cm cube), has a mass of no more than 1.33 kilograms, and typically uses commercial off-the-shelf electronic components. The CubeSat concept was first proposed by professors Bob Twiggs and Jordi Puig-Suari of California Polytechnic State University and Stanford University, respectively, in 1999 as an educational tool for university students. The goal was to make space technology more accessible and affordable to universities, research institutions, and small businesses. The first CubeSat, called CubeSat-1, was launched in June 2003 as a secondary payload on a Russian rocket. Since then, hundreds of CubeSats have been launched by various countries and organizations.
 <br>
+<br>
 ![First CubeSat](https://upload.wikimedia.org/wikipedia/commons/f/f2/Ncube2.jpg)
-
 <br>
 <br>
 CubeSats have become increasingly popular in recent years due to their low cost, ease of development and deployment, and versatility. Because of their small size, CubeSats can be launched as secondary payloads on larger rockets, which reduces the cost of getting them into space. Additionally, CubeSats can be easily customized to fit specific mission requirements, making them suitable for a wide range of applications.
