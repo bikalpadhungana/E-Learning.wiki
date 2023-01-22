@@ -36,56 +36,56 @@ There are several requirements that must be considered while designing the struc
 ### Structural dimensions
 
 The structural dimensions of a 1U CubeSat are defined by the CubeSat Specification Drawing. The general features of a 1U CubeSat are that it may not exceed 1.33 kg in mass, the center of mass must be within 2 cm of its geometric center. The structural dimensions of a 1U CubeSat is 100 mm per side. The hight can go up to 113.5. It is important to keep in mind that designing a structure for CubeSats is a complex process and it is necessary to consider all of these factors in order to achieve a successful design. The design process should be iterative, with testing and analysis at each stage to ensure that the final structure meets all of the requirements for the CubeSat mission. 
-***
+<br>
 
 ## Testing and analysis required for a 1U CubeSat structure:
-***
+<br>
  
 **Structural testing:** This type of testing is used to verify the structural integrity of the CubeSat structure and its ability to withstand the loads and vibrations that it will experience during launch. This includes testing for launch loads, thermal cycles, vibration, and shock.
-***
+<br>
  
 **Fatigue testing:** This type of testing is used to verify that the CubeSat structure can withstand the repeated loads and vibrations it will experience during its lifetime.
-***
+<br>
  
 **Thermal testing:** This type of testing is used to verify the thermal performance of the CubeSat structure and its ability to survive the extreme temperatures of space. This includes testing for solar radiation, conduction, and convection. Material testing: This type of testing is used to verify that the materials used in the CubeSat structure meet the required mechanical and thermal properties and can withstand the space environment.
-***
+<br>
  
 **Environmental testing:** This type of testing is used to verify that the CubeSat structure can withstand the harsh environment of space, including vacuum, radiation, and extreme temperatures. Finite Element Analysis (FEA): This type of analysis is used to simulate the loads, stresses and strains that the CubeSat structure will experience during launch and operations. This allows for optimization of the design and identification of potential failure points.
-***
+<br>
  
 **Computational Fluid Dynamics (CFD):** This type of analysis is used to simulate the thermal and fluid flow characteristics of the CubeSat structure. This allows for optimization of the thermal design and identification of potential thermal failure points. It's important to note that the CubeSat structure should be designed in a way that allows for easy access for testing, maintenance and repair and also it should be designed in a way that it can be easily integrated into different payloads or subsystems. 
 
-***
+<br>
 In addition to the testing and analysis mentioned above, there are several other considerations that should be taken into account when designing a 1U CubeSat structure. These include:
-***
+<br>
  
 **Design margins:** The structure should be designed with adequate margins to ensure that it can withstand the loads and environments it will experience during launch and on-orbit operations. 
-***
+<br>
 
 **EMI/EMC:** The structure should be designed to minimize electromagnetic interference (EMI) and electromagnetic compatibility (EMC) issues, which can affect the performance of electronic subsystems.
-***
+<br>
 
 **Outgassing:** The structure should be designed to minimize outgassing, which can contaminate other spacecraft and instruments.
-***
+<br>
  
 **Mass and volume constraints:** The structure should be designed to be as lightweight and compact as possible, to maximize the available volume for other subsystems and payloads.
-***
+<br>
  
 **Compatibility with launch vehicles and dispensers:** The structure should be designed to be compatible with the launch vehicle and dispenser that will be used for launch.
-***
+<br>
  
 **Cost:** The structure should be designed to minimize costs, while still meeting all of the requirements for the mission. 
-***
+<br>
 
 **Durability:** The structure should be designed to withstand the harsh environment of space and last for the duration of the mission, taking into account the factors such as radiation, thermal and mechanical loads.
-***
+<br>
  
 **Space debris:** The structure should be designed to minimize the risk of creating space debris, by ensuring that all parts remain attached to the CubeSat during launch, ejection and operation.
-***
+<br>
  
 **Standardization:** The structure should be designed to be compliant with relevant standards and regulations, such as NASA CubeSat standards. 
 
-***
+<br>
 Overall, designing a 1U CubeSat structure requires a balance between competing requirements, such as mass, volume, cost, and performance. The design process should be iterative, with multiple rounds of testing and analysis to optimize the design and ensure that it meets all of the requirements for the mission.
 
 
@@ -93,10 +93,15 @@ Overall, designing a 1U CubeSat structure requires a balance between competing r
 # CubeSat Sub-system: EPS
 
 The Electrical Power System (EPS) is a crucial subsystem for the proper functioning of a CubeSat. It is responsible for collecting, storing, and distributing the electrical power needed by other systems on the satellite to operate effectively. The EPS is also responsible for monitoring the overall health of the satellite, and protecting it and its subsystems from the high levels of radiation in space.
-
+<br>
+![Component of EPS](https://www.cubesatshop.com/wp-content/uploads/2019/12/Modular-EPS-legend-web.jpg)
+<br>
 ## Power Sources
 
 The primary source of power for a CubeSat's EPS is energy collected from solar panels. These panels are typically made of photovoltaic cells, which convert sunlight into electrical energy. The solar panels are typically mounted on the exterior of the CubeSat, and are designed to track the sun as the CubeSat orbits the Earth, in order to maximize the amount of energy collected. In addition to solar panels, CubeSats also typically include rechargeable batteries to store the energy collected by the solar panels. These batteries are used to provide power to the CubeSat during periods when it is not in direct sunlight, such as during eclipses or when it is in the Earth's shadow. The batteries also provide a buffer to smooth out any variations in the power supply from the solar panels, and provide power during periods of peak demand by the payload on-board the CubeSat.
+<br>
+![Storing charge in battery from solar pannel](https://github.com/Sontam3000/Antarikchya/raw/main/photos/33.png)
+
 ## Power Control and Distribution
 
 The EPS is responsible for regulating and distributing the power collected and stored by the solar panels and batteries to other systems throughout the CubeSat as needed. This is done through a power control and distribution unit. The power control and distribution unit is responsible for monitoring the power supply from the solar panels and batteries, and distributing the power to the various subsystems of the CubeSat as needed. It also includes a power conditioning unit, which is responsible for converting the power supply from the solar panels and batteries into the appropriate voltage levels for different systems and sensors.
@@ -106,11 +111,10 @@ The EPS also plays an important role in monitoring the overall health of the Cub
 ## Electrical Requirements
 
 In order to ensure the safety of the CubeSat during launch and operation, there are certain electrical requirements that are recommended for the standard CubeSat form factor that EPSs should adhere to. These include: No electronics may be active during launch to prevent any electrical or RF interference with the launch vehicle and primary payloads. CubeSats with rechargeable batteries must be fully deactivated during launch or launch with discharged batteries. One deployment switch is required (two are recommended) for each CubeSat. The deployment switch should be located at designated points. Developers who wish to perform testing and battery charging after integration must provide ground support equipment (GSE) that connects to the CubeSat through designated data ports. 
-
-***
+<br>
 A remove-before-flight (RBF) pin is required to deactivate the CubeSats during integration outside the P-POD. The pin will be removed once the CubeSats are placed inside the P-POD. RBF pins must fit within the designated data ports without protruding more than 6.5 mm from the rails when fully inserted. It is also important to note that the EPS should be designed to minimize power consumption and maximize energy efficiency to extend the CubeSat's lifespan in orbit. This includes using low-power consumption components and implementing power management strategies such as sleep modes and power cycling for subsystems. In conclusion, the Electrical Power System (EPS) is a crucial subsystem for the proper functioning of a CubeSat. It is responsible for collecting, storing, and distributing power, monitoring the overall health of the satellite, and protecting it and its subsystems from the high levels of radiation in space. The EPS must also adhere to certain electrical requirements to ensure the safety of the CubeSat during launch and operation, while also being designed to minimize power consumption and maximize energy efficiency to extend the CubeSat's lifespan in orbit.
 
-***
+<br>
 
 In conclusion, the Electrical Power System (EPS) is a crucial subsystem for the proper functioning of a CubeSat. It is responsible for collecting, storing, and distributing power, monitoring the overall health of the satellite, and protecting it and its subsystems from the high levels of radiation in space. The EPS must also adhere to certain electrical requirements to ensure the safety of the CubeSat during launch and operation.
 
@@ -148,75 +152,78 @@ lightweight, and compatible with a wide range of microcontroller types.
 ## Major Role of OBCs in CubeSats
 The OBC plays several key roles in the effective operation of a CubeSat. These functions include:
 **Attitude and orbit control:** The OBC is responsible for controlling the attitude and orbit of the CubeSat, ensuring that it stays within the desired parameters.
+<br>
 **Telemetry data management:** The OBC is responsible for receiving, processing, and storing telemetry data from CubeSat's various subsystems, such as the power distribution system, the communication system, and the payload.
- 
+<br> 
 ### Telecommunication actions: 
 The OBC is responsible for managing CubeSat's communication systems, including sending and receiving telecommands and telemetry data to and from the ground station.
  
 ### System housekeeping: 
 The OBC is responsible for monitoring the health and performance of CubeSat's subsystems and for performing any necessary housekeeping tasks, such as data backups and system updates.
+<br>
 On-board time synchronization: The OBC is responsible for maintaining accurate timekeeping on the CubeSat, which is crucial for accurate orbit prediction and coordination of activities.
+<br>
 Failure detection, isolation, and recovery: The OBC is responsible for detecting and isolating any failures that occur on the CubeSat, and for initiating recovery procedures to bring the CubeSat back to normal operation.
- 
+<br> 
 ## Requirements for Designing an OBC for a 1U CubeSat
 When designing an OBC for a 1U CubeSat, several key requirements must be considered to ensure that the OBC
 will be able to perform its functions effectively. These requirements include:
-***
+<br>
  
 **Processing capability:** The OBC must have the sufficient processing power to handle the demands of the CubeSat's payload and subsystems.
-*** 
+<br> 
 **Memory:** The OBC must have enough memory to store the data generated by the CubeSat's payload and subsystems, as well as any housekeeping data.
-***
+<br>
 
 **Interoperability and interfacing capabilities:** The OBC must be able to interface effectively with CubeSat's other subsystems, such as the power distribution system and the communication system.
-***
+<br>
 
  
 **Reliability of software:** The software running on the OBC must be reliable to ensure that the CubeSat can operate effectively.
-***
+<br>
 
 **Power requirements:** The OBC must be able to operate within the power constraints of the CubeSat.
-***
+<br>
 
  
 **Size and weight:** The OBC must be small and lightweight enough to fit within the 1U CubeSat's mass and volume constraints.
 Radiation tolerance: The OBC must be able to withstand the harsh radiation environment of space without suffering any damage or degradation in performance.
-***
+<br>
 
  
 **Single point of failure:** The OBC should be designed in such a way that it is able to withstand a single point of failure without compromising the overall functionality of the CubeSat.
-***
+<br>
 
 In addition to the requirements discussed above, there are a few other key factors to consider
 when designing an OBC for a 1U CubeSat. These include:
-***
+<br>
 
  
 **Thermal management:** The OBC must be able to operate within the CubeSat's thermal constraints, which can vary depending on the CubeSat's orbit and orientation.
-***
+<br>
 
 **Power management:** The OBC must be able to effectively manage the power consumption of the CubeSat's subsystems, in order to ensure that the CubeSat can operate for the duration of its mission.
-***
+<br>
 
  
 **Fault tolerance:** The OBC must be able to tolerate faults in the CubeSat's subsystems and continue to operate effectively.
-***
+<br>
 
  
 **Security:** The OBC must be designed with security in mind, to protect the CubeSat against cyber-attacks and unauthorized access.
-***
+<br>
 
  
 **Testability:** The OBC must be designed in such a way that it can be easily tested and verified before launch.
-***
+<br>
 
 **Scalability:** The OBC should be designed to be scalable, in order to accommodate CubeSat's future growth and expansion.
-***
+<br>
 
  
 Furthermore, when designing an OBC for a 1U CubeSat, it is important to consider the use of industry standards such as the CubeSat Design Specification (CDS) and the CubeSat Bus Standard (CSBS). Adhering to these standards can help ensure that the OBC is compatible with other CubeSat subsystems and can be easily integrated into the overall CubeSat design.
-Another important aspect to
-consider the development process, it should include detailed requirements
+<br>
+Another important aspect to consider the development process, it should include detailed requirements
 analysis, design, implementation, and verification phases. This process should
 be carried out with a high degree of collaboration between the different teams
 involved in the project, such as the mechanical, electrical, and software
@@ -225,7 +232,7 @@ In addition, the OBC
 hardware and software should be thoroughly tested before launch to ensure that
 it will work as intended in the space environment. This includes testing for
 radiation tolerance, thermal cycling, vibration, and shock.
-***
+<br>
 
  
 The On-Board Computer (OBC) is a critical component of a CubeSat mission, and its design must take into account a variety of factors to ensure its successful operation. These factors include processing capability, memory, interoperability and interfacing capabilities, reliability of software, power requirements, size and weight, radiation tolerance, single point of failure, thermal management, power management, fault tolerance, security, testability, scalability, and adherence to industry standards. It's essential to consider the state of the art of OBCs, the types of hardware and software used, and the major role and requirements that must be considered when designing an OBC for a 1U CubeSat. A well-designed OBC can help ensure the success of a CubeSat mission by ensuring that the satellite's subsystems can work together effectively and efficiently.
@@ -271,49 +278,49 @@ navigation and guidance.
 ## Functional Requirements of Sensor Sub-system
 The functional requirements
 of sensor sub-system on Cubesat includes:
-***
+<br>
 
 **High accuracy and resolution:** Sensors must be able to measure physical phenomena with high precision and accuracy.
-***
+<br>
  
 **Low power consumption:** Sensors must consume minimal power to extend the lifetime of the satellite.
-***
+<br>
 
 **Robustness to withstand harsh space environment:** Sensors must be able to withstand the extreme conditions of space, including radiation, temperature changes, and vacuum.
-***
+<br>
 
 **Compatibility with onboard computer:** Sensors must be compatible with the on-board computer and its software.
-***
+<br>
 
 **Low weight and volume:** Sensors must be lightweight and compact to fit within the limited space and weight constraints of Cubesats.
-***
+<br>
 
 ## Overview of Design Process of Sensor Sub-system
 
 **Identifying the requirements and constraints of the mission:** The sensor sub-system must be designed to meet the specific needs of the mission, such as sensing a specific physical phenomenon or collecting data for a specific research project.
-***
+<br>
 
 **Selecting the appropriate sensors for the mission:** The sensor sub-system must include sensors that are capable of measuring the physical phenomena required by the mission, and that meet the functional requirements of the system.
-***
+<br>
 
 **Designing the electrical interface between the sensors and onboard computer:** The sensor sub-system must include an electrical interface that connects the sensors to the onboard computer and allows the computer to read sensor data.
-***
+<br>
 
 **Testing and integrating the sensor sub-system with the rest of the satellite:** The sensor sub-system must be tested and integrated with the rest of the satellite, including the on-board computer and communication systems, to ensure proper operation Hardware and Design / Development of Sensor Sub-system.
-***
+<br>
 
 ## The hardware and design/development of sensor sub-system on Cubesat includes:
 **Selection of appropriate sensors based on the mission requirements:** This process involves evaluating different sensor options and selecting the ones that best meet the mission requirements in terms of accuracy, power consumption, and robustness.
-***
+<br>
 
 **Designing the electrical interface between the sensors and on-board computer:** This includes designing the circuit board and connections that allow the sensors to communicate with the on-board computer.
-***
+<br>
 
 **Implementing the sensor sub-system software and testing it with the rest of the satellite:** The sensor sub-system software is responsible for controlling the sensors, collecting and analyzing sensor data, and transmitting data to the on-board computer. It must be tested with the rest of the satellite software to ensure proper operation.
-***
+<br>
 
 **Integrating the sensor sub-system with the rest of the satellite and performing final testing before launch:** This includes physically integrating the sensor sub-system with the rest of the satellite, and performing comprehensive testing to ensure that the entire system is functioning properly before launch.
-***
+<br>
 
 Sensor sub-systems play a crucial role in Cubesat technology. They are responsible for
 detecting and measuring physical phenomena, and providing the necessary information
@@ -326,10 +333,9 @@ the harsh conditions of space. The process of designing, developing, testing,
 and integrating the sensor sub-system with the rest of the satellite is complex
 and require a comprehensive approach.
 
-***
+<br>
 
-In this chapter, we have
-discussed the importance of sensor sub-systems in Cubesats and the various
+In this chapter, we have discussed the importance of sensor sub-systems in Cubesats and the various
 types of sensors that are used. We have also covered the functional
 requirements and design considerations for sensor sub-systems, as well as the
 challenges and advancements in sensor technology. Sensor sub-systems play a
@@ -480,6 +486,6 @@ CubeSat Communications Protocol (CCP). These standards provide guidelines for
 the design and operation of the communication subsystem and can help to ensure
 compatibility between different CubeSats and ground stations.
 
-***
+<br>
 
 In conclusion, the communication subsystem in CubeSats plays a vital role in the successful operation of the satellite. The subsystem must be designed to meet the mission requirements while also taking into account the CubeSat's size and resource constraints. By understanding the components, design considerations, and best practices for communication subsystems in CubeSats, engineers and scientists can ensure that their CubeSat missions are successful.
