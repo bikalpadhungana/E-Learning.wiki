@@ -1,6 +1,14 @@
 # CubeSat Sub-system: Structure
 
-A structure sub-system in a cubesat refers to the physical framework of the satellite, which includes the frame, body, and other structural components that hold the various subsystems in place and provide protection for the satellite during launch and operation. This subsystem is critical for maintaining the structural integrity of the cubesat and ensuring it can withstand the various forces and stresses it will encounter in space. The structure subsystem is extremely important in cubesats, as it provides the basic framework for the rest of the satellite's subsystems and enables the satellite to maintain its shape and integrity in space. In humans, the structural system is made up of the body itself, including the skeleton, muscles, and skin. The skeleton provides support for the body, while the muscles allow for movement, and the skin protects the internal organs from external shocks. Similarly, in satellites, the structural subsystem serves two main roles: to protect the internal equipment so that it can withstand launch and the space environment, and to support the internal equipment so that it can function. The structural subsystem provides the physical framework for the satellite, and includes the frame, body, and other structural components that hold the various subsystems in place and provide protection for the satellite during launch and operation. The structural subsystem is critical for maintaining the structural integrity of the satellite and ensuring it can withstand the various forces and stresses it will encounter in space. The structural subsystem must also be able to withstand the forces encountered during launch and deployment, such as vibrations, acceleration, and shock. The structural subsystem is essential for the safe and successful operation of a satellite in space.
+A structure sub-system in a CubeSat refers to the physical framework of the satellite, which includes the frame, body, and other structural components that hold the various subsystems in place and provide protection for the satellite during launch and operation. This subsystem is critical for maintaining the structural integrity of the CubeSat and ensuring it can withstand the various forces and stresses it will encounter in space. The structure subsystem is extremely important in CubeSats, as it provides the basic framework for the rest of the satellite's subsystems and enables the satellite to maintain its shape and integrity in space. 
+<br>
+![Human Skeleton](https://www.visiblebody.com/hubfs/Blog_Images/Blog%20Overhaul/3d-skeletal-system-shoulder-girdle-all-bones.png)
+<br>
+In humans, the structural system is made up of the body itself, including the skeleton, muscles, and skin. The skeleton provides support for the body, while the muscles allow for movement, and the skin protects the internal organs from external shocks. Similarly, in satellites, the structural subsystem serves two main roles: to protect the internal equipment so that it can withstand launch and the space environment, and to support the internal equipment so that it can function. 
+<br>
+![Structure frame ](https://www.spacemanic.com/images/products/cubesat-structures-2.png)
+<br>
+The structural subsystem provides the physical framework for the satellite and includes the frame, body, and other structural components that hold the various subsystems in place and provide protection for the satellite during launch and operation. The structural subsystem is critical for maintaining the structural integrity of the satellite and ensuring it can withstand the various forces and stresses it will encounter in space. The structural subsystem must also be able to withstand the forces encountered during launch and deployment, such as vibrations, acceleration, and shock. The structural subsystem is essential for the safe and successful operation of a satellite in space.
 
 ## Designing the Structure
 
@@ -8,11 +16,14 @@ The design process of the 1U CubeSat structure begins with sketching and concept
 
 ### Introduction to Sketch
 
-Sketching is the initial step in the design process for any structure. It is a quick and easy way to explore different design options and to visualize the structure in 3D. Sketches can be done by hand or using computer-aided design (CAD) software. In the case of CubeSats, it is important to consider the size and weight constraints of the 1U structure while sketching. The sketch should also include any mounting points for subsystems or payloads.
-
+Sketching is the initial step in the design process for any structure. It is a quick and easy way to explore different design options and visualize the structure in 3D. Sketches can be done by hand or using computer-aided design (CAD) software. In the case of CubeSats, it is important to consider the size and weight constraints of the 1U structure while sketching. The sketch should also include any mounting points for subsystems or payloads.
+<br>
+![Sketch](https://i0.wp.com/www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2017/06/copypaste-1.gif?ssl=1)
 ### 3D Designing and Modelling
 
-After the initial sketch, the design process moves on to 3D designing and modelling. This is where the structure is designed in detail using 3D CAD software. 3D models provide a more accurate representation of the final product and allow for simulations and stress analysis to be run. It is important to consider the structural requirements of the CubeSat, such as strength, stiffness, and mass, while designing the 3D model. It is also important to consider the manufacturing process during this stage, as some features may not be feasible to produce with certain manufacturing methods.
+After the initial sketch, the design process moves on to 3D designing and modeling. This is where the structure is designed in detail using 3D CAD software. 3D models provide a more accurate representation of the final product and allow for simulations and stress analysis to be run. It is important to consider the structural requirements of the CubeSat, such as strength, stiffness, and mass while designing the 3D model. It is also important to consider the manufacturing process during this stage, as some features may not be feasible to produce with certain manufacturing methods.
+<br>
+![Sketch to 3D](https://bitfab.io/wp-content/uploads/2020/06/revolve-1.gif)
 
 ### Manufacturing process of 3D design
 
